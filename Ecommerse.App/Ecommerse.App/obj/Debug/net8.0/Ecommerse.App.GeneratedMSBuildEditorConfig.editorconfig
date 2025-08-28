@@ -1,0 +1,149 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Ecommerse.App
+build_property.RootNamespace = Ecommerse.App
+build_property.ProjectDir = /Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CartItemPage/addToCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2FydEl0ZW1QYWdlL2FkZFRvQ2FydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CartItemPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2FydEl0ZW1QYWdlL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CartItemPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2FydEl0ZW1QYWdlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CartItemPage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2FydEl0ZW1QYWdlL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CategoryPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0ZWdvcnlQYWdlL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CategoryPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0ZWdvcnlQYWdlL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CategoryPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0ZWdvcnlQYWdlL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CategoryPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0ZWdvcnlQYWdlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/CategoryPage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQ2F0ZWdvcnlQYWdlL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Error403.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3I0MDMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0xvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/LoginPage/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTG9naW5QYWdlL0xvZ291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/ProductPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdFBhZ2UvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/ProductPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdFBhZ2UvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/ProductPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdFBhZ2UvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/ProductPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdFBhZ2UvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/ProductPage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJvZHVjdFBhZ2UvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Shared/_UserLogedInView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19Vc2VyTG9nZWRJblZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/adriannowicki/Desktop/github/03-projekt-Fluffyguy611-main/Ecommerse.App/Ecommerse.App/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-lco08nfleh

@@ -1,0 +1,19 @@
+﻿@if (!string.IsNullOrEmpty(ViewContext.HttpContext.Session.GetString("Username")))
+{
+    <li class="nav-item">
+        <a class="nav-link text-dark align-content-end">Welcome, @ViewContext.HttpContext.Session.GetString("Username")!</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-area="" asp-page="/CartItemPage/Index">Cart</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-area="" asp-page="/LoginPage/Logout">Logout</a>
+    </li>
+
+}
+else
+{
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-area="" asp-page="/LoginPage/Login">Login</a>
+    </li>
+}
